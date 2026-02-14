@@ -1,0 +1,6 @@
+14:27:49.844 [main] INFO  base1.Base0 - Browser launched successfully
+14:28:06.175 [main] INFO  base1.Base0 - City selected:Manali
+14:28:07.645 [main] INFO  base1.Base0 - Scrolled and clicked 
+14:28:11.974 [main] INFO  base1.Base0 - inside click search button method
+14:28:17.273 [main] INFO  base1.Base0 - Test execution completed
+14:28:17.276 [main] INFO  base1.Base0 - Browser closed

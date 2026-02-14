@@ -1,0 +1,8 @@
+14:25:14.480 [main] INFO  base1.Base0 - inside click search button method
+14:25:18.562 [main] INFO  base1.Base0 - Test execution completed
+14:25:18.562 [main] INFO  base1.Base0 - Browser closed
+14:26:37.290 [main] INFO  base1.Base0 - Browser is starting
+14:26:47.544 [main] INFO  base1.Base0 - Browser launched successfully
+14:26:49.865 [main] INFO  base1.Base0 - Test execution completed
+14:26:49.866 [main] INFO  base1.Base0 - Browser closed
+14:27:37.364 [main] INFO  base1.Base0 - Browser is starting
